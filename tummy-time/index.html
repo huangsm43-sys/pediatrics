@@ -1,0 +1,681 @@
+<!doctype html><html lang="zh-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>趴趴遊戲</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&amp;family=Zen+Maru+Gothic:wght@500;700;900&amp;display=swap" rel="stylesheet"><style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:"Noto Sans TC", sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.-bottom-16{bottom:-4rem}.-left-16{left:-4rem}.-right-14{right:-3.5rem}.-top-14{top:-3.5rem}.top-0{top:0px}.bottom-5{bottom:1.25rem}.right-5{right:1.25rem}.z-10{z-index:10}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-1{margin-top:0.25rem;margin-bottom:0.25rem}.my-3{margin-top:0.75rem;margin-bottom:0.75rem}.mb-3{margin-bottom:0.75rem}.mb-3\.5{margin-bottom:0.875rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-2{margin-bottom:0.5rem}.mt-4{margin-top:1rem}.mb-6{margin-bottom:1.5rem}.mt-0\.5{margin-top:0.125rem}.mt-2{margin-top:0.5rem}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2\.5{margin-bottom:0.625rem}.mt-1{margin-top:0.25rem}.mt-8{margin-top:2rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-2{height:0.5rem}.h-4{height:1rem}.h-48{height:12rem}.h-52{height:13rem}.h-7{height:1.75rem}.h-auto{height:auto}.h-3\.5{height:0.875rem}.h-8{height:2rem}.h-full{height:100%}.h-11{height:2.75rem}.h-12{height:3rem}.h-14{height:3.5rem}.h-3{height:0.75rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.w-2{width:0.5rem}.w-4{width:1rem}.w-48{width:12rem}.w-52{width:13rem}.w-7{width:1.75rem}.w-full{width:100%}.w-8{width:2rem}.w-11{width:2.75rem}.w-12{width:3rem}.w-20{width:5rem}.w-32{width:8rem}.w-44{width:11rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.max-w-4xl{max-width:56rem}.max-w-2xl{max-width:42rem}.max-w-lg{max-width:32rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.scroll-mt-16{scroll-margin-top:4rem}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-6{gap:1.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-2\.5{gap:0.625rem}.space-y-14 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(3.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(3.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.scroll-smooth{scroll-behavior:smooth}.rounded-full{border-radius:9999px}.rounded-2xl{border-radius:1rem}.rounded-xl{border-radius:0.75rem}.rounded{border-radius:0.25rem}.rounded-3xl{border-radius:1.5rem}.rounded-lg{border-radius:0.5rem}.border{border-width:1px}.border-2{border-width:2px}.border-b-2{border-bottom-width:2px}.border-l-4{border-left-width:4px}.border-t{border-top-width:1px}.border-t-2{border-top-width:2px}.border-navycharcoal\/10{border-color:rgb(43 45 66 / 0.1)}.border-terracotta\/30{border-color:rgb(224 122 95 / 0.3)}.border-sage\/40{border-color:rgb(129 178 154 / 0.4)}.border-mustard{--tw-border-opacity:1;border-color:rgb(242 204 143 / var(--tw-border-opacity, 1))}.border-sage\/35{border-color:rgb(129 178 154 / 0.35)}.border-navycharcoal\/15{border-color:rgb(43 45 66 / 0.15)}.border-sage{--tw-border-opacity:1;border-color:rgb(129 178 154 / var(--tw-border-opacity, 1))}.border-terracotta\/25{border-color:rgb(224 122 95 / 0.25)}.border-sage\/30{border-color:rgb(129 178 154 / 0.3)}.border-transparent{border-color:transparent}.border-amber-500{--tw-border-opacity:1;border-color:rgb(245 158 11 / var(--tw-border-opacity, 1))}.border-mustard\/50{border-color:rgb(242 204 143 / 0.5)}.border-navycharcoal{--tw-border-opacity:1;border-color:rgb(43 45 66 / var(--tw-border-opacity, 1))}.border-red-200{--tw-border-opacity:1;border-color:rgb(254 202 202 / var(--tw-border-opacity, 1))}.border-red-300{--tw-border-opacity:1;border-color:rgb(252 165 165 / var(--tw-border-opacity, 1))}.border-terracotta{--tw-border-opacity:1;border-color:rgb(224 122 95 / var(--tw-border-opacity, 1))}.border-terracotta\/20{border-color:rgb(224 122 95 / 0.2)}.bg-mustardlight{--tw-bg-opacity:1;background-color:rgb(253 246 231 / var(--tw-bg-opacity, 1))}.bg-red-50{--tw-bg-opacity:1;background-color:rgb(254 242 242 / var(--tw-bg-opacity, 1))}.bg-sagelight{--tw-bg-opacity:1;background-color:rgb(235 244 239 / var(--tw-bg-opacity, 1))}.bg-terracotta{--tw-bg-opacity:1;background-color:rgb(224 122 95 / var(--tw-bg-opacity, 1))}.bg-terracottalight{--tw-bg-opacity:1;background-color:rgb(252 236 232 / var(--tw-bg-opacity, 1))}.bg-warmcream\/95{background-color:rgb(253 251 247 / 0.95)}.bg-warmpaper{--tw-bg-opacity:1;background-color:rgb(247 242 232 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-sagelight\/80{background-color:rgb(235 244 239 / 0.8)}.bg-terracottalight\/45{background-color:rgb(252 236 232 / 0.45)}.bg-white\/90{background-color:rgb(255 255 255 / 0.9)}.bg-sage{--tw-bg-opacity:1;background-color:rgb(129 178 154 / var(--tw-bg-opacity, 1))}.bg-sagelight\/55{background-color:rgb(235 244 239 / 0.55)}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-mustardlight\/75{background-color:rgb(253 246 231 / 0.75)}.bg-mustard{--tw-bg-opacity:1;background-color:rgb(242 204 143 / var(--tw-bg-opacity, 1))}.bg-mustardlight\/60{background-color:rgb(253 246 231 / 0.6)}.bg-mustardlight\/70{background-color:rgb(253 246 231 / 0.7)}.bg-mustardlight\/80{background-color:rgb(253 246 231 / 0.8)}.bg-red-100{--tw-bg-opacity:1;background-color:rgb(254 226 226 / var(--tw-bg-opacity, 1))}.bg-red-50\/70{background-color:rgb(254 242 242 / 0.7)}.bg-red-500{--tw-bg-opacity:1;background-color:rgb(239 68 68 / var(--tw-bg-opacity, 1))}.bg-sagelight\/50{background-color:rgb(235 244 239 / 0.5)}.bg-sagelight\/60{background-color:rgb(235 244 239 / 0.6)}.bg-sagelight\/70{background-color:rgb(235 244 239 / 0.7)}.bg-terracottalight\/50{background-color:rgb(252 236 232 / 0.5)}.bg-terracottalight\/60{background-color:rgb(252 236 232 / 0.6)}.bg-warmpaper\/70{background-color:rgb(247 242 232 / 0.7)}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-sage{--tw-gradient-from:#81B29A var(--tw-gradient-from-position);--tw-gradient-to:rgb(129 178 154 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-terracotta{--tw-gradient-to:#E07A5F var(--tw-gradient-to-position)}.object-contain{object-fit:contain}.p-6{padding:1.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-3\.5{padding:0.875rem}.p-5{padding:1.25rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.pb-10{padding-bottom:2.5rem}.pt-7{padding-top:1.75rem}.pb-20{padding-bottom:5rem}.pb-5{padding-bottom:1.25rem}.text-left{text-align:left}.text-center{text-align:center}.font-rounded{font-family:"Zen Maru Gothic", "Noto Sans TC", sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-base{font-size:1rem;line-height:1.5rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[11px\]{font-size:11px}.text-lg{font-size:1.125rem;line-height:1.75rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-medium{font-weight:500}.uppercase{text-transform:uppercase}.leading-snug{line-height:1.375}.leading-relaxed{line-height:1.625}.tracking-wider{letter-spacing:0.05em}.text-navycharcoal{--tw-text-opacity:1;color:rgb(43 45 66 / var(--tw-text-opacity, 1))}.text-red-700{--tw-text-opacity:1;color:rgb(185 28 28 / var(--tw-text-opacity, 1))}.text-terracotta{--tw-text-opacity:1;color:rgb(224 122 95 / var(--tw-text-opacity, 1))}.text-softslate{--tw-text-opacity:1;color:rgb(92 96 122 / var(--tw-text-opacity, 1))}.text-sage{--tw-text-opacity:1;color:rgb(129 178 154 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-softslate\/85{color:rgb(92 96 122 / 0.85)}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.accent-terracotta{accent-color:#E07A5F}.accent-sage{accent-color:#81B29A}.accent-amber-500{accent-color:#f59e0b}.opacity-75{opacity:0.75}.opacity-80{opacity:0.8}.opacity-0{opacity:0}.opacity-85{opacity:0.85}.shadow-notebook{--tw-shadow:4px 4px 0px 0px rgba(43, 45, 66, 0.12);--tw-shadow-colored:4px 4px 0px 0px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-notebook-coral{--tw-shadow:4px 4px 0px 0px rgba(224, 122, 95, 0.25);--tw-shadow-colored:4px 4px 0px 0px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-notebook-mustard{--tw-shadow:4px 4px 0px 0px rgba(242, 204, 143, 0.45);--tw-shadow-colored:4px 4px 0px 0px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-notebook-sage{--tw-shadow:4px 4px 0px 0px rgba(129, 178, 154, 0.28);--tw-shadow-colored:4px 4px 0px 0px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.duration-200{transition-duration:200ms}.selection\:bg-mustard *::selection{--tw-bg-opacity:1;background-color:rgb(242 204 143 / var(--tw-bg-opacity, 1))}.selection\:text-navycharcoal *::selection{--tw-text-opacity:1;color:rgb(43 45 66 / var(--tw-text-opacity, 1))}.selection\:bg-mustard::selection{--tw-bg-opacity:1;background-color:rgb(242 204 143 / var(--tw-bg-opacity, 1))}.selection\:text-navycharcoal::selection{--tw-text-opacity:1;color:rgb(43 45 66 / var(--tw-text-opacity, 1))}.hover\:border-terracotta\/40:hover{border-color:rgb(224 122 95 / 0.4)}.hover\:border-sage\/50:hover{border-color:rgb(129 178 154 / 0.5)}.hover\:border-amber-400:hover{--tw-border-opacity:1;border-color:rgb(251 191 36 / var(--tw-border-opacity, 1))}.hover\:border-amber-500:hover{--tw-border-opacity:1;border-color:rgb(245 158 11 / var(--tw-border-opacity, 1))}.hover\:border-navycharcoal\/40:hover{border-color:rgb(43 45 66 / 0.4)}.hover\:border-sage:hover{--tw-border-opacity:1;border-color:rgb(129 178 154 / var(--tw-border-opacity, 1))}.hover\:border-terracotta:hover{--tw-border-opacity:1;border-color:rgb(224 122 95 / var(--tw-border-opacity, 1))}.hover\:bg-mustardlight:hover{--tw-bg-opacity:1;background-color:rgb(253 246 231 / var(--tw-bg-opacity, 1))}.hover\:bg-red-100:hover{--tw-bg-opacity:1;background-color:rgb(254 226 226 / var(--tw-bg-opacity, 1))}.hover\:bg-sagelight:hover{--tw-bg-opacity:1;background-color:rgb(235 244 239 / var(--tw-bg-opacity, 1))}.hover\:bg-terracottalight:hover{--tw-bg-opacity:1;background-color:rgb(252 236 232 / var(--tw-bg-opacity, 1))}.hover\:bg-\[\#d16a4f\]:hover{--tw-bg-opacity:1;background-color:rgb(209 106 79 / var(--tw-bg-opacity, 1))}.hover\:bg-mustard\/40:hover{background-color:rgb(242 204 143 / 0.4)}.hover\:bg-\[\#6fa088\]:hover{--tw-bg-opacity:1;background-color:rgb(111 160 136 / var(--tw-bg-opacity, 1))}.hover\:bg-warmcream:hover{--tw-bg-opacity:1;background-color:rgb(253 251 247 / var(--tw-bg-opacity, 1))}.hover\:bg-warmpaper:hover{--tw-bg-opacity:1;background-color:rgb(247 242 232 / var(--tw-bg-opacity, 1))}.hover\:text-terracotta:hover{--tw-text-opacity:1;color:rgb(224 122 95 / var(--tw-text-opacity, 1))}.hover\:shadow-notebook:hover{--tw-shadow:4px 4px 0px 0px rgba(43, 45, 66, 0.12);--tw-shadow-colored:4px 4px 0px 0px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:shadow-notebook-coral:hover{--tw-shadow:4px 4px 0px 0px rgba(224, 122, 95, 0.25);--tw-shadow-colored:4px 4px 0px 0px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:shadow-notebook-mustard:hover{--tw-shadow:4px 4px 0px 0px rgba(242, 204, 143, 0.45);--tw-shadow-colored:4px 4px 0px 0px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:shadow-notebook-sage:hover{--tw-shadow:4px 4px 0px 0px rgba(129, 178, 154, 0.28);--tw-shadow-colored:4px 4px 0px 0px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.focus-visible\:outline:focus-visible{outline-style:solid}.focus-visible\:outline-2:focus-visible{outline-width:2px}.focus-visible\:outline-offset-2:focus-visible{outline-offset:2px}.focus-visible\:outline-amber-600:focus-visible{outline-color:#d97706}.focus-visible\:outline-navycharcoal:focus-visible{outline-color:#2B2D42}.focus-visible\:outline-sage:focus-visible{outline-color:#81B29A}.focus-visible\:outline-terracotta:focus-visible{outline-color:#E07A5F}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.active\:scale-90:active{--tw-scale-x:.9;--tw-scale-y:.9;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 640px){.sm\:col-span-2{grid-column:span 2 / span 2}.sm\:inline{display:inline}.sm\:w-60{width:15rem}.sm\:w-48{width:12rem}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:gap-5{gap:1.25rem}.sm\:gap-3{gap:0.75rem}.sm\:p-10{padding:2.5rem}.sm\:p-8{padding:2rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:p-7{padding:1.75rem}.sm\:pb-14{padding-bottom:3.5rem}.sm\:pt-11{padding-top:2.75rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-xs{font-size:0.75rem;line-height:1rem}}@media (min-width: 768px){.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-end{align-items:flex-end}.md\:justify-start{justify-content:flex-start}.md\:gap-8{gap:2rem}.md\:self-auto{align-self:auto}.md\:text-left{text-align:left}}@media (min-width: 1024px){.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}}</style><style>
+    /* 手繪繪本筆記本背景質感 */
+    body {
+      background-color: #FDFBF7;
+      background-image: 
+        radial-gradient(#E5DEC9 1.2px, transparent 1.2px),
+        linear-gradient(to bottom, transparent 31px, rgba(229, 222, 201, 0.35) 32px);
+      background-size: 32px 32px, 100% 32px;
+      color: #2B2D42;
+      overflow-x: hidden;
+    }
+
+    /* 隱藏水平捲軸但保留滑動 */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* 手繪感不規則圓角卡片 */
+    .sketch-card {
+      border-radius: 22px 26px 20px 24px / 24px 20px 26px 22px;
+      border: 2px solid rgba(43, 45, 66, 0.14);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    /* 手繪虛線分隔 */
+    .sketch-dashed {
+      background-image: linear-gradient(to right, rgba(43, 45, 66, 0.2) 50%, rgba(255, 255, 255, 0) 0%);
+      background-position: bottom;
+      background-size: 14px 2px;
+      background-repeat: repeat-x;
+    }
+
+    /* 柔和浮動動畫（僅用於裝飾圖示） */
+    @keyframes softBob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    .animate-bob {
+      animation: softBob 3.8s ease-in-out infinite;
+    }
+
+    /* 淡入動畫 */
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-slide {
+      animation: fadeSlide 0.28s ease-out forwards;
+    }
+  </style><style>html{font-size:clamp(14px,1.25vw,16px)}@media print{*{print-color-adjust:exact}}</style></head><body class="antialiased selection:bg-mustard selection:text-navycharcoal" style="min-height: 768px; display: flow-root;">
+  <!-- ==================== 置頂快速導覽列 ==================== -->
+  <nav class="sticky top-0 z-40 bg-warmcream/95 backdrop-blur-md border-b-2 border-navycharcoal/10 shadow-sm">
+   <div class="max-w-4xl mx-auto px-3 py-2.5 flex items-center justify-between gap-2">
+    <a href="#top" class="flex items-center gap-2 shrink-0 font-rounded font-black text-terracotta text-sm sm:text-base"> <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-terracottalight text-terracotta"> 
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+       <circle cx="12" cy="12" r="9"></circle> <path d="M8 14s1.5 2 4 2 4-2 4-2"></path> <line x1="9" y1="9" x2="9.01" y2="9"></line> <line x1="15" y1="9" x2="15.01" y2="9"></line>
+      </svg> 
+     </span> <span class="hidden sm:inline">4 個月成長與遊戲指南</span> </a>
+    <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5 text-xs sm:text-sm font-medium">
+     <a href="#sec-milestones" class="shrink-0 px-3 py-1.5 rounded-full bg-warmpaper hover:bg-sagelight text-navycharcoal transition">1.解鎖新技能</a> <a href="#sec-tummytime" class="shrink-0 px-3 py-1.5 rounded-full bg-warmpaper hover:bg-mustardlight text-navycharcoal transition">2.Tummy Time</a> <a href="#sec-games" class="shrink-0 px-3 py-1.5 rounded-full bg-warmpaper hover:bg-terracottalight text-navycharcoal transition">3.親子小遊戲</a> <a href="#sec-safety" class="shrink-0 px-3 py-1.5 rounded-full bg-red-50 hover:bg-red-100 text-red-700 transition">4.安心與安全</a> <a href="#sec-faq" class="shrink-0 px-3 py-1.5 rounded-full bg-warmpaper hover:bg-sagelight text-navycharcoal transition">5.常見Q&amp;A</a>
+    </div>
+   </div>
+  </nav>
+  <!-- ==================== 頁首 Hero 區塊 ==================== -->
+  <header id="top" class="relative pt-7 pb-10 sm:pt-11 sm:pb-14 px-4 overflow-hidden">
+   <div class="max-w-4xl mx-auto">
+    <div class="bg-white sketch-card shadow-notebook p-6 sm:p-10 relative overflow-hidden">
+     <!-- 背景裝飾圓形 -->
+     <div class="absolute -top-14 -right-14 w-48 h-48 rounded-full bg-mustardlight opacity-80 pointer-events-none"></div>
+     <div class="absolute -bottom-16 -left-16 w-52 h-52 rounded-full bg-sagelight opacity-75 pointer-events-none"></div>
+     <div class="relative z-10 flex flex-col md:flex-row items-center gap-6 md:gap-8">
+      <!-- 左側文字與署名 -->
+      <div class="flex-1 text-center md:text-left">
+       <div class="inline-flex flex-wrap items-center justify-center md:justify-start gap-2 px-3.5 py-1.5 rounded-full bg-terracottalight border border-terracotta/30 text-terracotta text-xs sm:text-sm font-bold mb-3.5">
+        <span class="w-2 h-2 rounded-full bg-terracotta"></span> <span>4 個月健兒門診衛教系列</span>
+       </div>
+       <h1 class="font-rounded font-black text-2xl sm:text-4xl text-navycharcoal leading-snug mb-3" style="text-align:start;direction:ltr;font-size:35.999px;line-height:1.111;line-height:round(down, 1.111em, 1px);font-family:'YAFdJgMrcdw,0'"><canva-richtext style="display: contents; word-break: break-word; overflow-wrap: break-word;"><span style="color:#2b2d42"><span style="font-weight:900;font-kerning:normal">翻身預備備！</span></span> 
+         <br> 
+         <span style="color:#e07a5f"><span style="font-weight:900;font-kerning:normal">4 個月大</span><span style="font-weight:900;font-kerning:normal">寶寶的成長小</span><span style="font-weight:900;font-kerning:normal">遊戲</span></span></canva-richtext></h1>
+       <p class="text-softslate text-sm sm:text-base leading-relaxed mb-4" style="color:#5c607a;text-align:start;direction:ltr;font-size:15.9995px;line-height:1.5;line-height:round(down, 1.5em, 1px);font-family:'YAHO2pzGHBE,0'"><canva-richtext style="display: contents; word-break: break-word; overflow-wrap: break-word;"><span style="font-kerning:normal">抬頭挺胸、</span><span style="font-kerning:normal">咯咯</span><span style="font-kerning:normal">笑、伊伊嗚哇</span><span style="font-kerning:normal">，陪寶寶在每天 15 分鐘為目標</span><span style="font-kerning:normal">的俯臥</span><span style="font-kerning:normal">遊戲裡，長出滿滿的力量與好奇心。</span></canva-richtext></p>
+       <!-- 醫師監修徽章 -->
+       <div class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-sagelight/80 border border-sage/40 text-navycharcoal text-xs sm:text-sm font-bold mb-5" style="background-color:#deffd0ff;color:#2b2d42;text-align:start;direction:ltr;font-size:13.9996px;line-height:1.429;line-height:round(down, 1.429em, 1px);font-family:'YAHO2pzGHBE,0'">
+        <svg class="w-4 h-4 text-sage shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+         <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path> <path d="m9 12 2 2 4-4"></path>
+        </svg>
+        <canva-richtext style="display: contents; word-break: break-word; overflow-wrap: break-word;"><span style="font-weight:700;font-kerning:normal">輔大醫院 兒童醫學部</span><span style="font-weight:700;font-kerning:normal"> 黃崧銘 醫師 監修</span></canva-richtext>
+       </div>
+       <div class="flex flex-wrap justify-center md:justify-start gap-3">
+        <a href="#sec-milestones" class="px-5 py-2.5 rounded-full bg-terracotta text-white font-bold text-sm shadow-notebook-coral hover:bg-[#d16a4f] transition active:scale-95"> 勾選寶寶新技能 </a> <a href="#sec-games" class="px-5 py-2.5 rounded-full bg-mustardlight border-2 border-mustard text-navycharcoal font-bold text-sm hover:bg-mustard/40 transition active:scale-95"> 看 4 個親子小遊戲 </a>
+       </div>
+      </div>
+      <!-- 右側主視覺插圖 -->
+      <div class="w-52 sm:w-60 shrink-0 animate-bob">
+       <img id="hero-baby-image" src="pic0.png" alt="趴在遊戲墊上微笑的寶寶，旁邊有搖鈴、星星與愛心" loading="lazy" class="canva-image w-full h-auto" style="aspect-ratio: 260 / 220; object-fit: contain;">
+      </div>
+     </div>
+    </div>
+   </div>
+  </header>
+  <main class="max-w-4xl mx-auto px-4 space-y-14 sm:space-y-18 pb-20">
+   <!-- ==================== 第一區：4 個月寶寶的「解鎖新技能」（互動式發展檢核表） ==================== -->
+   <section id="sec-milestones" class="scroll-mt-16">
+    <div class="bg-white sketch-card shadow-notebook p-6 sm:p-8 border-2 border-sage/35">
+     <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-5 sketch-dashed">
+      <div>
+       <span class="inline-block px-3 py-1 rounded-full bg-sagelight text-sage font-bold text-xs tracking-wider mb-2" style="color:#81b29a;text-align:start;direction:ltr;letter-spacing:0.05em;font-size:11.9997px;line-height:1.333;line-height:round(down, 1.333em, 1px);font-family:'YAHO2pzGHBE,0'"><canva-richtext style="display: contents; word-break: break-word; overflow-wrap: break-word;"><span style="font-weight:700;font-kerning:normal">PART 01｜寶寶</span><span style="font-weight:700;font-kerning:normal">發展檢核</span></canva-richtext></span>
+       <h2 class="font-rounded font-black text-2xl sm:text-3xl text-navycharcoal">4 個月寶寶的「解鎖新技能」</h2>
+      </div>
+      <button type="button" onclick="resetMilestones()" class="self-start md:self-auto px-3.5 py-1.5 rounded-full bg-warmpaper hover:bg-terracottalight text-softslate hover:text-terracotta text-xs font-bold border border-navycharcoal/15 transition cursor-pointer"> ↺ 重新勾選 </button>
+     </div>
+     <p class="text-sm sm:text-base text-softslate leading-relaxed mt-4 mb-5" style="color:#2b2d42;text-align:start;direction:ltr;font-size:15.9995px;line-height:1.5;line-height:round(down, 1.5em, 1px);font-family:'YAHO2pzGHBE,0'"><canva-richtext style="display: contents; word-break: break-word; overflow-wrap: break-word;"><span style="color:#5c607a;font-kerning:normal">寶寶</span><span style="color:#5c607a;font-kerning:normal">滿 4 個月囉！他</span><span style="color:#5c607a;font-kerning:normal">不再只是軟綿綿、整天睡覺</span><span style="color:#5c607a;font-kerning:normal">，他的脖子更有力氣、眼睛變得更亮，也開始用笑聲和雙手跟這個世界打招呼。每個寶寶都有自己的成長時區，來看看你的寶寶解鎖哪些成就吧！</span><span style="font-weight:700;font-kerning:normal">只要大部分項目有做到，就代表寶寶正穩穩地在軌道上前進喔！</span></canva-richtext></p>
+     <!-- 進度條與即時鼓勵回饋 -->
+     <div class="bg-warmpaper rounded-2xl p-4 sm:p-5 border border-navycharcoal/10 mb-6">
+      <div class="flex items-center justify-between text-xs sm:text-sm font-bold mb-2">
+       <span class="text-navycharcoal">🎯 寶寶目前解鎖的新技能進度</span> <span id="milestone-count" class="px-3 py-0.5 rounded-full bg-white text-terracotta shadow-sm">已解鎖 0 / 9 項</span>
+      </div>
+      <div class="w-full h-3.5 bg-white rounded-full overflow-hidden border border-navycharcoal/10 mb-3">
+       <div id="milestone-bar" class="h-full bg-gradient-to-r from-sage to-terracotta transition-all duration-300 rounded-full" style="width: 0%"></div>
+      </div>
+      <div id="milestone-feedback" class="text-xs sm:text-sm text-navycharcoal flex items-center gap-2.5 bg-white/90 p-3 rounded-xl border-l-4 border-sage">
+       <span class="text-xl">🌱</span> <span id="milestone-feedback-text">點選下方寶寶已經會做的動作，一起記錄他可愛的成長足跡吧！</span>
+      </div>
+     </div>
+     <!-- 三大分類檢核卡片 -->
+     <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+      <!-- 分類 1：粗大動作 -->
+      <div class="bg-terracottalight/45 rounded-2xl p-4 sm:p-5 border border-terracotta/25 flex flex-col">
+       <div class="flex items-center gap-2 mb-3">
+        <span class="w-8 h-8 rounded-xl bg-terracotta text-white flex items-center justify-center font-bold text-sm shrink-0">💪</span>
+        <h3 class="font-rounded font-bold text-base sm:text-lg text-navycharcoal" style="text-align:start;direction:ltr;font-family:'YAFdJgMrcdw,0'"><canva-richtext style="display: contents; word-break: break-word; overflow-wrap: break-word;"><span style="color:#2b2d42;font-size:17.9995px;line-height:1.556;line-height:round(down, 1.556em, 1px)"><span style="font-weight:700;font-kerning:normal">粗大動作</span></span> 
+          <br> 
+          <span style="color:#e07a5f;font-size:12.6663px;line-height:1.556;line-height:round(down, 1.556em, 1px)"><span style="font-weight:500;font-kerning:normal">身體更有力了！</span></span></canva-richtext></h3>
+       </div>
+       <div class="space-y-2.5 flex-1">
+        <label class="ms-item cursor-pointer flex items-start gap-2.5 p-3 rounded-xl bg-white border-2 border-transparent hover:border-terracotta/40 transition select-none shadow-sm"> <input type="checkbox" class="ms-checkbox mt-0.5 w-4 h-4 accent-terracotta rounded cursor-pointer shrink-0" onchange="updateMilestones()"> 
+         <div class="text-xs sm:text-sm leading-snug">
+          <div class="font-bold text-navycharcoal">趴著抬頭 90 度</div>
+          <div class="text-softslate text-xs mt-0.5">能用前臂或手肘撐起上半身，頭部穩定抬高與地面呈 90 度，左右轉頭看風景。</div>
+         </div> </label> <label class="ms-item cursor-pointer flex items-start gap-2.5 p-3 rounded-xl bg-white border-2 border-transparent hover:border-terracotta/40 transition select-none shadow-sm"> <input type="checkbox" class="ms-checkbox mt-0.5 w-4 h-4 accent-terracotta rounded cursor-pointer shrink-0" onchange="updateMilestones()"> 
+         <div class="text-xs sm:text-sm leading-snug">
+          <div class="font-bold text-navycharcoal">直立時頭穩穩</div>
+          <div class="text-softslate text-xs mt-0.5">直立抱起或扶坐時，脖子能穩定控制頭部，不會東倒西歪。</div>
+         </div> </label> <label class="ms-item cursor-pointer flex items-start gap-2.5 p-3 rounded-xl bg-white border-2 border-transparent hover:border-terracotta/40 transition select-none shadow-sm"> <input type="checkbox" class="ms-checkbox mt-0.5 w-4 h-4 accent-terracotta rounded cursor-pointer shrink-0" onchange="updateMilestones()"> 
+         <div class="text-xs sm:text-sm leading-snug">
+          <div class="font-bold text-navycharcoal">準備學翻身</div>
+          <div class="text-softslate text-xs mt-0.5">躺著時會把雙腳抬高高踢、身體扭動，甚至能從趴姿翻回仰躺或試著側翻。</div>
+         </div> </label>
+       </div>
+      </div>
+      <!-- 分類 2：精細動作與視覺 -->
+      <div class="bg-sagelight/55 rounded-2xl p-4 sm:p-5 border border-sage/30 flex flex-col">
+       <div class="flex items-center gap-2 mb-3">
+        <span class="w-8 h-8 rounded-xl bg-sage text-white flex items-center justify-center font-bold text-sm shrink-0">👀</span>
+        <h3 class="font-rounded font-bold text-base sm:text-lg text-navycharcoal" style="text-align:start;direction:ltr;font-family:'YAFdJgMrcdw,0'"><canva-richtext style="display: contents; word-break: break-word; overflow-wrap: break-word;"><span style="color:#2b2d42;font-size:17.9995px;line-height:1.556;line-height:round(down, 1.556em, 1px)"><span style="font-weight:700;font-kerning:normal">精細動作與視覺</span></span> 
+          <br> 
+          <span style="color:#81b29a;font-size:12.6663px;line-height:1.556;line-height:round(down, 1.556em, 1px)"><span style="font-weight:500;font-kerning:normal">小手變靈巧了！</span></span></canva-richtext></h3>
+       </div>
+       <div class="space-y-2.5 flex-1">
+        <label class="ms-item cursor-pointer flex items-start gap-2.5 p-3 rounded-xl bg-white border-2 border-transparent hover:border-sage/50 transition select-none shadow-sm"> <input type="checkbox" class="ms-checkbox mt-0.5 w-4 h-4 accent-sage rounded cursor-pointer shrink-0" onchange="updateMilestones()"> 
+         <div class="text-xs sm:text-sm leading-snug">
+          <div class="font-bold text-navycharcoal">雙手合十吃手手</div>
+          <div class="text-softslate text-xs mt-0.5">兩隻小手會在胸前碰在一起玩，也喜歡把手放進嘴巴探索（正常口腔期，不用阻止喔！）。</div>
+         </div> </label> <label class="ms-item cursor-pointer flex items-start gap-2.5 p-3 rounded-xl bg-white border-2 border-transparent hover:border-sage/50 transition select-none shadow-sm"> <input type="checkbox" class="ms-checkbox mt-0.5 w-4 h-4 accent-sage rounded cursor-pointer shrink-0" onchange="updateMilestones()"> 
+         <div class="text-xs sm:text-sm leading-snug">
+          <div class="font-bold text-navycharcoal">伸手抓握玩具</div>
+          <div class="text-softslate text-xs mt-0.5">看到面前的搖鈴或吊飾，會主動伸手去拍打或抓住，拿在手上搖一搖。</div>
+         </div> </label> <label class="ms-item cursor-pointer flex items-start gap-2.5 p-3 rounded-xl bg-white border-2 border-transparent hover:border-sage/50 transition select-none shadow-sm"> <input type="checkbox" class="ms-checkbox mt-0.5 w-4 h-4 accent-sage rounded cursor-pointer shrink-0" onchange="updateMilestones()"> 
+         <div class="text-xs sm:text-sm leading-snug">
+          <div class="font-bold text-navycharcoal">眼神追焦 180 度</div>
+          <div class="text-softslate text-xs mt-0.5">眼睛能跟著移動的玩具或爸媽的臉，從左邊一路順暢看到右邊。</div>
+         </div> </label>
+       </div>
+      </div>
+      <!-- 分類 3：語言與社交互動 -->
+      <div class="bg-mustardlight/75 rounded-2xl p-4 sm:p-5 border border-mustard flex flex-col">
+       <div class="flex items-center gap-2 mb-3">
+        <span class="w-8 h-8 rounded-xl bg-amber-500 text-white flex items-center justify-center font-bold text-sm shrink-0">😄</span>
+        <h3 class="font-rounded font-bold text-base sm:text-lg text-navycharcoal" style="text-align:start;direction:ltr;font-family:'YAFdJgMrcdw,0'"><canva-richtext style="display: contents; word-break: break-word; overflow-wrap: break-word;"><span style="color:#2b2d42;font-size:17.9995px;line-height:1.556;line-height:round(down, 1.556em, 1px)"><span style="font-weight:700;font-kerning:normal">語言與社交互動</span></span> 
+          <br> 
+          <span style="color:#b45309;font-size:12.6663px;line-height:1.556;line-height:round(down, 1.556em, 1px)"><span style="font-weight:500;font-kerning:normal">變成</span><span style="font-weight:500;font-kerning:normal">愛笑小可愛</span><span style="font-weight:500;font-kerning:normal">！</span></span></canva-richtext></h3>
+       </div>
+       <div class="space-y-2.5 flex-1">
+        <label class="ms-item cursor-pointer flex items-start gap-2.5 p-3 rounded-xl bg-white border-2 border-transparent hover:border-amber-400 transition select-none shadow-sm"> <input type="checkbox" class="ms-checkbox mt-0.5 w-4 h-4 accent-amber-500 rounded cursor-pointer shrink-0" onchange="updateMilestones()"> 
+         <div class="text-xs sm:text-sm leading-snug">
+          <div class="font-bold text-navycharcoal">發出咯咯笑聲</div>
+          <div class="text-softslate text-xs mt-0.5">被逗弄時會發出清脆笑聲，開心時還會興奮尖叫或發出「啊、咕、嗚」等母音。</div>
+         </div> </label> <label class="ms-item cursor-pointer flex items-start gap-2.5 p-3 rounded-xl bg-white border-2 border-transparent hover:border-amber-400 transition select-none shadow-sm"> <input type="checkbox" class="ms-checkbox mt-0.5 w-4 h-4 accent-amber-500 rounded cursor-pointer shrink-0" onchange="updateMilestones()"> 
+         <div class="text-xs sm:text-sm leading-snug">
+          <div class="font-bold text-navycharcoal">會跟大人聊天</div>
+          <div class="text-softslate text-xs mt-0.5">當爸媽對他說話時，會看著你的臉、停下來聽，並用聲音或表情回應你。</div>
+         </div> </label> <label class="ms-item cursor-pointer flex items-start gap-2.5 p-3 rounded-xl bg-white border-2 border-transparent hover:border-amber-400 transition select-none shadow-sm"> <input type="checkbox" class="ms-checkbox mt-0.5 w-4 h-4 accent-amber-500 rounded cursor-pointer shrink-0" onchange="updateMilestones()"> 
+         <div class="text-xs sm:text-sm leading-snug">
+          <div class="font-bold text-navycharcoal">對聲音有反應</div>
+          <div class="text-softslate text-xs mt-0.5">聽到搖鈴聲或背後有人叫他，會轉頭尋找聲音的來源。</div>
+         </div> </label>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <!-- ==================== 第二區：為什麼每天都要「Tummy Time（俯臥時間）」？ ==================== -->
+   <section id="sec-tummytime" class="scroll-mt-16">
+    <div class="text-center mb-6">
+     <span class="inline-block px-3 py-1 rounded-full bg-mustardlight text-navycharcoal font-bold text-xs tracking-wider mb-2" style="color:#2b2d42;text-align:center;direction:ltr;letter-spacing:0.05em;font-size:11.9997px;line-height:1.333;line-height:round(down, 1.333em, 1px);font-family:'YAHO2pzGHBE,0'"><canva-richtext style="display: contents; word-break: break-word; overflow-wrap: break-word;"><span style="font-weight:700;font-kerning:normal">PART 02｜嬰兒趴趴</span><span style="font-weight:700;font-kerning:normal">運動</span></canva-richtext></span>
+     <h2 class="font-rounded font-black text-2xl sm:text-3xl text-navycharcoal">為什麼每天都要「Tummy Time（俯臥時間）」？</h2>
+     <p class="text-softslate text-sm sm:text-base mt-2 max-w-2xl mx-auto" style="color:#5c607a;text-align:center;direction:ltr;font-size:15.9995px;line-height:1.5;line-height:round(down, 1.5em, 1px);font-family:'YAHO2pzGHBE,0'"><canva-richtext style="display: contents; word-break: break-word; overflow-wrap: break-word;"><span style="font-kerning:normal">寶寶睡覺時一定要「仰睡」才安全，但白天清醒時，</span><span style="font-kerning:normal">多讓他「</span><span style="color:#0097b2;font-weight:700;font-kerning:normal">趴著玩</span><span style="font-kerning:normal">」！Tummy Time 是 4 個月大左右</span><span style="font-kerning:normal">寶寶最棒的全身運動，而且</span><span style="font-kerning:normal">好處多多：</span></canva-richtext></p>
+    </div>
+    <!-- 3 大好處圖卡 -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5 mb-6">
+     <div class="bg-white sketch-card shadow-notebook-coral p-5" style="background-color:#ffffff">
+      <img id="tummytime-head-shape-image" src="pic1.png" alt="微笑的寶寶插畫，旁邊有黃色光芒" loading="lazy" class="canva-image w-32 h-auto object-contain mb-3 rounded-xl">
+      <h3 class="font-rounded font-bold text-lg text-navycharcoal mb-1.5">1. 練出好頭型</h3>
+      <p class="text-sm text-softslate leading-relaxed">減少後腦勺長時間壓在床墊上的時間，有效預防與改善扁頭、斜頭，讓寶寶擁有自然圓潤的頭型。</p>
+     </div>
+     <div class="bg-white sketch-card shadow-notebook-sage p-5">
+      <img id="tummytime-crawling-image" src="pic2.png" alt="趴著爬行的微笑寶寶插畫" loading="lazy" class="canva-image w-32 h-auto object-contain mb-3 rounded-xl" style="background-color:#ffffff">
+      <h3 class="font-rounded font-bold text-lg text-navycharcoal mb-1.5">2. 幫翻身與爬行打底</h3>
+      <p class="text-sm text-softslate leading-relaxed">強化頸部、背部、肩膀與核心肌群，幫寶寶存夠肌力本錢，讓接下來的翻身、坐立與爬行更順利。</p>
+     </div>
+     <div class="bg-white sketch-card shadow-notebook-mustard p-5">
+      <img id="tummytime-world-image" src="pic3.png" alt="寶寶趴著仰望黃色星星吊飾的插畫" loading="lazy" class="canva-image w-32 h-auto object-contain mb-3 rounded-xl" style="background-color:#ffffff">
+      <h3 class="font-rounded font-bold text-lg text-navycharcoal mb-1.5">3. 換個視角看世界</h3>
+      <p class="text-sm text-softslate leading-relaxed">趴著看世界跟躺著看天花板完全不同！能刺激視覺與空間感發展，還能順便溫和按摩肚子、幫助腸胃蠕動減少脹氣。</p>
+     </div>
+    </div>
+    <!-- 實戰秘訣 ＋ 互動式「今日 Tummy Time 累積記錄器」 -->
+    <div class="bg-white sketch-card shadow-notebook p-6 sm:p-7 border-2 border-mustard">
+     <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+      <!-- 左側實戰秘訣 -->
+      <div class="lg:col-span-7 space-y-3">
+       <h3 class="font-rounded font-black text-lg sm:text-xl text-navycharcoal flex items-center gap-2"><span class="px-2.5 py-0.5 rounded-lg bg-mustard text-navycharcoal text-xs font-bold">實戰秘訣</span> <span>4 個月 Tummy Time 怎麼安排？</span></h3>
+       <ul class="space-y-2.5 text-sm text-navycharcoal">
+        <li class="flex items-start gap-2.5"><span class="text-terracotta font-bold">⏱️</span> <span><strong>時間目標：</strong>每天清醒時分段進行，每次 5～10 分鐘，一天累積 <strong class="text-terracotta">30～60 分鐘</strong>（依寶寶體力慢慢增加，不用一次勉強）。</span></li>
+        <li class="flex items-start gap-2.5"><span class="text-sage font-bold">🌤️</span> <span><strong>最佳時機：</strong>剛睡醒、換完尿布、心情好的時候進行。<strong>避開剛喝完奶的 30 分鐘內</strong>，以免壓迫肚子溢吐奶。</span></li>
+        <li class="flex items-start gap-2.5"><span class="text-amber-600 font-bold">🛡️</span> <span><strong>場地安全：</strong>在鋪有軟墊的地板或較硬的床墊上進行，<strong>大人全程必須在旁陪伴</strong>；寶寶趴累了想睡覺時，務必立刻翻回仰睡。</span></li>
+       </ul>
+      </div>
+      <!-- 右側互動小工具：今日累積小記錄器 -->
+      <div class="lg:col-span-5 bg-warmpaper rounded-2xl p-4 sm:p-5 border border-navycharcoal/10 text-center">
+       <div class="text-xs font-bold text-softslate uppercase tracking-wider mb-1">今日 Tummy Time 累積小記錄</div>
+       <div class="font-rounded font-black text-3xl text-terracotta my-1">
+        <span id="tt-minutes">0</span> <span class="text-base font-bold text-navycharcoal">/ 30～60 分鐘</span>
+       </div>
+       <!-- 進度條 -->
+       <div class="w-full h-3 bg-white rounded-full overflow-hidden border border-navycharcoal/10 my-3">
+        <div id="tt-bar" class="h-full bg-sage transition-all duration-300 rounded-full" style="width: 0%"></div>
+       </div>
+       <div class="flex flex-wrap justify-center gap-2 mb-2.5">
+        <button type="button" onclick="addTummyTime(5)" class="px-3.5 py-2 rounded-xl bg-sage text-white font-bold text-xs sm:text-sm shadow-sm hover:bg-[#6fa088] transition active:scale-95 cursor-pointer"> + 5 分鐘 </button> <button type="button" onclick="addTummyTime(10)" class="px-3.5 py-2 rounded-xl bg-terracotta text-white font-bold text-xs sm:text-sm shadow-sm hover:bg-[#d16a4f] transition active:scale-95 cursor-pointer"> + 10 分鐘 </button> <button type="button" onclick="resetTummyTime()" class="px-3 py-2 rounded-xl bg-white text-softslate font-bold text-xs border border-navycharcoal/15 hover:bg-warmcream transition cursor-pointer"> 歸零 </button>
+       </div>
+       <p id="tt-status" class="text-xs text-softslate">每次分段累積一點點，很快就達標囉！</p>
+      </div>
+     </div>
+    </div>
+   </section>
+   <!-- ==================== 第三區：每天 15 分鐘！4 個親子互動小遊戲（互動切換頁籤） ==================== -->
+   <section id="sec-games" class="scroll-mt-16">
+    <div class="text-center mb-6">
+     <span class="inline-block px-3 py-1 rounded-full bg-terracottalight text-terracotta font-bold text-xs tracking-wider mb-2">PART 03｜地板遊戲時間</span>
+     <h2 class="font-rounded font-black text-2xl sm:text-3xl text-navycharcoal">每天 15 分鐘！4 個親子互動小遊戲</h2>
+     <p class="text-softslate text-sm sm:text-base mt-2 max-w-2xl mx-auto">不需要買昂貴的聲光玩具，爸媽的臉、聲音和家裡的小物品，就是寶寶最好的教練！點擊下方遊戲卡片看看怎麼玩：</p>
+    </div>
+    <!-- 4 個遊戲切換按鈕 -->
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 mb-5" role="tablist">
+     <button id="game-btn-1" onclick="switchGame(1)" class="game-tab p-3 rounded-2xl font-rounded font-bold text-xs sm:text-sm border-2 border-terracotta bg-terracotta text-white shadow-notebook-coral transition text-left cursor-pointer"> 
+      <div class="opacity-85 text-[11px]">遊戲 1｜練抬頭</div> 
+      <div class="mt-0.5">鏡子裡的小寶貝</div> 
+     </button> <button id="game-btn-2" onclick="switchGame(2)" class="game-tab p-3 rounded-2xl font-rounded font-bold text-xs sm:text-sm border-2 border-navycharcoal/15 bg-white text-navycharcoal hover:bg-warmpaper transition text-left cursor-pointer"> 
+      <div class="text-softslate text-[11px]">遊戲 2｜安全感</div> 
+      <div class="mt-0.5">爸媽人體小山坡</div> 
+     </button> <button id="game-btn-3" onclick="switchGame(3)" class="game-tab p-3 rounded-2xl font-rounded font-bold text-xs sm:text-sm border-2 border-navycharcoal/15 bg-white text-navycharcoal hover:bg-warmpaper transition text-left cursor-pointer"> 
+      <div class="text-softslate text-[11px]">遊戲 3｜誘發側翻</div> 
+      <div class="mt-0.5">追逐小搖鈴</div> 
+     </button> <button id="game-btn-4" onclick="switchGame(4)" class="game-tab p-3 rounded-2xl font-rounded font-bold text-xs sm:text-sm border-2 border-navycharcoal/15 bg-white text-navycharcoal hover:bg-warmpaper transition text-left cursor-pointer"> 
+      <div class="text-softslate text-[11px]">遊戲 4｜語言社交</div> 
+      <div class="mt-0.5">你一句、我一句</div> 
+     </button>
+    </div>
+    <!-- 遊戲詳細內容面板 -->
+    <div class="bg-white sketch-card shadow-notebook p-6 sm:p-8">
+     <!-- 遊戲 1：鏡子裡的小帥哥／小美女 -->
+     <div id="game-panel-1" class="game-panel animate-fade-slide">
+      <div class="flex flex-col md:flex-row items-center gap-6">
+       <!-- 手繪插畫：寶寶照安全鏡子 -->
+       <div class="w-44 sm:w-48 shrink-0 bg-terracottalight/50 rounded-3xl p-4 flex items-center justify-center">
+        <svg viewBox="0 0 180 150" fill="none" class="w-full h-auto">
+         <!-- 寶寶安全立鏡 -->
+         <rect x="26" y="24" width="68" height="88" rx="14" fill="#EBF4EF" stroke="#2B2D42" stroke-width="2.5"></rect> <rect x="33" y="31" width="54" height="74" rx="9" fill="#FFFFFF" stroke="#81B29A" stroke-width="2"></rect> <!-- 鏡子裡的寶寶笑臉倒影 -->
+         <circle cx="60" cy="68" r="18" fill="#FDE2D2" stroke="#2B2D42" stroke-width="2"></circle> <circle cx="54" cy="65" r="2" fill="#2B2D42"></circle> <circle cx="66" cy="65" r="2" fill="#2B2D42"></circle> <path d="M56 72C58 75 62 75 64 72" stroke="#2B2D42" stroke-width="2" stroke-linecap="round"></path> <!-- 鏡子反光線 -->
+         <path d="M40 42L48 36" stroke="#81B29A" stroke-width="2" stroke-linecap="round"></path> <!-- 鏡子支架 -->
+         <path d="M88 112L102 112L94 74" stroke="#2B2D42" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path> <!-- 趴著看鏡子的寶寶背影 -->
+         <circle cx="132" cy="74" r="22" fill="#FDE2D2" stroke="#2B2D42" stroke-width="2.5"></circle> <path d="M126 52C128 45 136 45 138 52" stroke="#2B2D42" stroke-width="2.5" stroke-linecap="round"></path> <path d="M114 96C128 92 156 96 164 114H106C106 105 110 98 114 96Z" fill="#E07A5F" stroke="#2B2D42" stroke-width="2.5"></path>
+        </svg>
+       </div>
+       <div class="flex-1">
+        <div class="inline-block px-3 py-1 rounded-full bg-terracottalight text-terracotta text-xs font-bold mb-2">訓練重點：抬頭肌力 ＆ 視覺專注</div>
+        <h3 class="font-rounded font-black text-xl sm:text-2xl text-navycharcoal mb-3">遊戲 1：鏡子裡的小帥哥／小美女</h3>
+        <div class="space-y-3 text-sm sm:text-base text-navycharcoal leading-relaxed">
+         <p><strong class="text-terracotta">🎯 怎麼玩：</strong>
+          <br>
+          在寶寶趴著的前方放一面<strong>嬰兒專用安全鏡子</strong>（不易碎材質），讓他在鏡子裡看到自己。爸媽也可以一起入鏡，在旁邊對鏡子裡的寶寶揮揮手。</p>
+         <div class="p-3.5 rounded-2xl bg-warmpaper border-l-4 border-terracotta text-sm">
+          <strong class="text-navycharcoal">✨ 小驚喜：</strong>4 個月寶寶超喜歡看人臉！為了看清楚鏡子裡那個可愛的小寶寶，他會更努力把頭和胸部撐高，甚至對著鏡子咯咯笑喔！
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+     <!-- 遊戲 2：心貼心「爸媽人體小山坡」（已更新為安全胸前趴姿） -->
+     <div id="game-panel-2" class="game-panel hidden animate-fade-slide">
+      <div class="flex flex-col md:flex-row items-center gap-6">
+       <!-- 手繪插畫：爸媽半躺抱著寶寶胸口對胸口 Tummy Time -->
+       <div class="w-44 sm:w-48 shrink-0 bg-sagelight/60 rounded-3xl p-4 flex items-center justify-center">
+        <svg viewBox="0 0 180 150" fill="none" class="w-full h-auto">
+         <!-- 靠墊/枕頭 -->
+         <path d="M18 124C18 90 36 62 62 62C72 62 78 74 74 96L64 124H18Z" fill="#F2CC8F" stroke="#2B2D42" stroke-width="2.5"></path> <!-- 大人半躺輪廓 -->
+         <circle cx="56" cy="44" r="18" fill="#FDE2D2" stroke="#2B2D42" stroke-width="2.5"></circle> <path d="M49 43C51 41 54 41 56 43" stroke="#2B2D42" stroke-width="2" stroke-linecap="round"></path> <path d="M53 50C56 53 60 52 62 49" stroke="#2B2D42" stroke-width="2" stroke-linecap="round"></path> <!-- 大人身體斜坡 -->
+         <path d="M56 64C76 74 114 96 154 114V128H48L56 64Z" fill="#81B29A" stroke="#2B2D42" stroke-width="2.5" stroke-linejoin="round"></path> <!-- 寶寶趴在大人胸前抬頭對看 -->
+         <circle cx="94" cy="64" r="15" fill="#FDE2D2" stroke="#2B2D42" stroke-width="2.5"></circle> <circle cx="88" cy="62" r="1.8" fill="#2B2D42"></circle> <path d="M85 68C87 70 90 70 92 68" stroke="#2B2D42" stroke-width="1.8" stroke-linecap="round"></path> <path d="M98 78C112 84 128 94 136 104L116 108C104 100 94 90 98 78Z" fill="#E07A5F" stroke="#2B2D42" stroke-width="2.3"></path> <!-- 大人溫柔護住寶寶的手 -->
+         <path d="M68 82C82 88 98 92 112 90" stroke="#FDE2D2" stroke-width="6" stroke-linecap="round"></path> <path d="M68 82C82 88 98 92 112 90" stroke="#2B2D42" stroke-width="2.2" stroke-linecap="round"></path> <!-- 小愛心 -->
+         <path d="M74 34C74 31 78 29 80 32C82 29 86 31 86 34C86 38 80 42 80 42C80 42 74 38 74 34Z" fill="#E07A5F"></path>
+        </svg>
+       </div>
+       <div class="flex-1">
+        <div class="inline-block px-3 py-1 rounded-full bg-sagelight text-sage text-xs font-bold mb-2">訓練重點：建立安全感 ＆ 頸背肌力（怕趴寶寶首選！）</div>
+        <h3 class="font-rounded font-black text-xl sm:text-2xl text-navycharcoal mb-3">遊戲 2：心貼心「爸媽人體小山坡」</h3>
+        <div class="space-y-3 text-sm sm:text-base text-navycharcoal leading-relaxed">
+         <p><strong class="text-sage">🎯 怎麼玩：</strong>
+          <br>
+          爸媽半躺在沙發或床上（背部墊高約 30～45 度，像一座舒適的小山坡），讓寶寶面對面趴在你的胸口上，雙手溫柔護住寶寶的背部與屁股。輕聲叫寶寶的名字或做鬼臉，鼓勵他抬起頭來看你的臉！</p>
+         <div class="p-3.5 rounded-2xl bg-sagelight/50 border-l-4 border-sage text-sm">
+          <strong class="text-navycharcoal">✨ 小驚喜：</strong>很多一放到地板上趴著就大哭的寶寶，只要趴在爸媽溫暖的胸口、聽著熟悉的心跳聲並看著爸媽的臉，就會瞬間變得超有安全感，不知不覺就願意把頭抬高高囉！等寶寶越來越習慣，再慢慢調整大人的躺平角度，循序漸進過渡到地板練習。
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+     <!-- 遊戲 3：追逐小搖鈴 -->
+     <div id="game-panel-3" class="game-panel hidden animate-fade-slide">
+      <div class="flex flex-col md:flex-row items-center gap-6">
+       <!-- 手繪插畫：小搖鈴與弧形移動軌跡 -->
+       <div class="w-44 sm:w-48 shrink-0 bg-mustardlight/80 rounded-3xl p-4 flex items-center justify-center">
+        <svg viewBox="0 0 180 150" fill="none" class="w-full h-auto">
+         <!-- 移動軌跡虛線弧 -->
+         <path d="M36 66C56 32 124 32 144 66" stroke="#E07A5F" stroke-width="2.5" stroke-dasharray="5 5" stroke-linecap="round"></path> <!-- 左右小箭頭 -->
+         <path d="M32 60L35 68L43 65" stroke="#E07A5F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path> <path d="M148 60L145 68L137 65" stroke="#E07A5F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path> <!-- 中央小搖鈴 -->
+         <g transform="translate(76, 22)">
+          <rect x="11" y="24" width="6" height="24" rx="3" fill="#F2CC8F" stroke="#2B2D42" stroke-width="2.3"></rect> <circle cx="14" cy="14" r="12" fill="#E07A5F" stroke="#2B2D42" stroke-width="2.3"></circle> <circle cx="10" cy="10" r="2.5" fill="#FDFBF7"></circle>
+         </g>
+         <!-- 仰躺伸手的寶寶 -->
+         <circle cx="90" cy="106" r="20" fill="#FDE2D2" stroke="#2B2D42" stroke-width="2.5"></circle> <circle cx="84" cy="103" r="2" fill="#2B2D42"></circle> <circle cx="96" cy="103" r="2" fill="#2B2D42"></circle> <path d="M86 111C88 114 92 114 94 111" stroke="#2B2D42" stroke-width="2" stroke-linecap="round"></path> <!-- 舉起的小手 -->
+         <path d="M70 106C58 96 58 84 66 78" stroke="#FDE2D2" stroke-width="7" stroke-linecap="round"></path> <path d="M70 106C58 96 58 84 66 78" stroke="#2B2D42" stroke-width="2.3" stroke-linecap="round"></path> <path d="M110 106C122 96 122 84 114 78" stroke="#FDE2D2" stroke-width="7" stroke-linecap="round"></path> <path d="M110 106C122 96 122 84 114 78" stroke="#2B2D42" stroke-width="2.3" stroke-linecap="round"></path>
+        </svg>
+       </div>
+       <div class="flex-1">
+        <div class="inline-block px-3 py-1 rounded-full bg-mustardlight text-amber-800 text-xs font-bold mb-2">訓練重點：誘發側翻啟動 ＆ 手眼協調</div>
+        <h3 class="font-rounded font-black text-xl sm:text-2xl text-navycharcoal mb-3">遊戲 3：追逐小搖鈴</h3>
+        <div class="space-y-3 text-sm sm:text-base text-navycharcoal leading-relaxed">
+         <p><strong class="text-amber-700">🎯 怎麼玩：</strong>
+          <br>
+          寶寶仰躺時，在他的頭頂上方約 20～30 公分處輕搖沙鈴或鮮豔布書，吸引他伸手抓；接著慢慢把玩具往左側或右側地板移動，引導他的視線與身體跟著轉向側面。</p>
+         <div class="p-3.5 rounded-2xl bg-mustardlight/60 border-l-4 border-amber-500 text-sm">
+          <strong class="text-navycharcoal">✨ 小驚喜：</strong>這是幫寶寶練習「翻身啟動」最自然的引導方式！讓寶寶自己帶動肩膀與骨盆轉動，千萬不要硬掰寶寶的手腳幫他翻喔！
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+     <!-- 遊戲 4：面對面「你一句、我一句」 -->
+     <div id="game-panel-4" class="game-panel hidden animate-fade-slide">
+      <div class="flex flex-col md:flex-row items-center gap-6">
+       <!-- 手繪插畫：對話泡泡與微笑 -->
+       <div class="w-44 sm:w-48 shrink-0 bg-warmpaper rounded-3xl p-4 flex items-center justify-center">
+        <svg viewBox="0 0 180 150" fill="none" class="w-full h-auto">
+         <!-- 大人的對話泡泡 -->
+         <path d="M24 34C24 25 32 18 42 18H78C88 18 96 25 96 34V52C96 61 88 68 78 68H52L38 78V68H42C32 68 24 61 24 52V34Z" fill="#81B29A" stroke="#2B2D42" stroke-width="2.3" stroke-linejoin="round"></path> <circle cx="48" cy="43" r="3" fill="#FFFFFF"></circle> <circle cx="60" cy="43" r="3" fill="#FFFFFF"></circle> <circle cx="72" cy="43" r="3" fill="#FFFFFF"></circle> <!-- 寶寶的對話泡泡 -->
+         <path d="M84 82C84 73 92 66 102 66H138C148 66 156 73 156 82V100C156 109 148 116 138 116H132V126L118 116H102C92 116 84 109 84 100V82Z" fill="#E07A5F" stroke="#2B2D42" stroke-width="2.3" stroke-linejoin="round"></path> <path d="M110 91C114 96 126 96 130 91" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"></path> <!-- 小音符裝飾 -->
+         <path d="M126 36V22L138 19V33" stroke="#2B2D42" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path> <circle cx="123" cy="36" r="3.5" fill="#F2CC8F" stroke="#2B2D42" stroke-width="2"></circle> <circle cx="135" cy="33" r="3.5" fill="#F2CC8F" stroke="#2B2D42" stroke-width="2"></circle>
+        </svg>
+       </div>
+       <div class="flex-1">
+        <div class="inline-block px-3 py-1 rounded-full bg-warmpaper text-navycharcoal text-xs font-bold mb-2">訓練重點：語言啟蒙 ＆ 親子依附關係</div>
+        <h3 class="font-rounded font-black text-xl sm:text-2xl text-navycharcoal mb-3">遊戲 4：面對面「你一句、我一句」</h3>
+        <div class="space-y-3 text-sm sm:text-base text-navycharcoal leading-relaxed">
+         <p><strong class="text-navycharcoal">🎯 怎麼玩：</strong>
+          <br>
+          換尿布或剛睡醒時，靠近寶寶的臉約 20～30 公分，用溫柔、誇張一點的語調對他說話。當寶寶發出「啊～咕～」的聲音時，<strong>模仿他的聲音回應他</strong>，然後停下來微笑等他接話。</p>
+         <div class="p-3.5 rounded-2xl bg-warmpaper border-l-4 border-navycharcoal text-sm">
+          <strong class="text-navycharcoal">✨ 小驚喜：</strong>這種「輪流發聲」的互動，正在幫寶寶建立大腦最早的對話節奏！也可以順便拿出黑白或高對比布書，指著圖片說故事給他聽喔。
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <!-- ==================== 第四區：醫師的安心提醒（紅旗警訊與安全守則） ==================== -->
+   <section id="sec-safety" class="scroll-mt-16 space-y-6">
+    <div class="text-center mb-6">
+     <span class="inline-block px-3 py-1 rounded-full bg-red-100 text-red-700 font-bold text-xs tracking-wider mb-2">PART 04｜醫師的安心提醒</span>
+     <h2 class="font-rounded font-black text-2xl sm:text-3xl text-navycharcoal">發展紅旗警訊 ＆ 翻身期安全 3 鐵律</h2>
+     <p class="text-softslate text-sm sm:text-base mt-2">把這兩張重要提醒存下來，守護寶寶平安快樂地探索世界！</p>
+    </div>
+    <!-- 區塊 A：發展紅旗警訊 -->
+    <div class="bg-white sketch-card border-2 border-red-300 shadow-sm overflow-hidden">
+     <div class="bg-red-500 text-white px-5 py-3.5 flex items-center gap-2.5">
+      <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+       <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path> <line x1="4" y1="22" x2="4" y2="15"></line>
+      </svg>
+      <h3 class="font-rounded font-black text-lg sm:text-xl">什麼時候需要請兒科醫師評估？（發展紅旗警訊）</h3>
+     </div>
+     <div class="p-5 sm:p-6">
+      <p class="text-sm text-softslate mb-4">每個寶寶的成長步調不同，不用跟別人比較；但如果滿 4 個月出現以下任一情況，建議在健兒門診時主動告訴醫師，讓我們一起幫寶寶做更仔細的評估：</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-navycharcoal">
+       <div class="p-3.5 rounded-xl bg-red-50/70 border border-red-200 flex items-start gap-2.5">
+        <span class="text-red-600 font-black">1.</span> <span><strong>趴著時完全無法抬頭</strong>，或直立抱起時頭頸依然軟趴趴、完全無法支撐。</span>
+       </div>
+       <div class="p-3.5 rounded-xl bg-red-50/70 border border-red-200 flex items-start gap-2.5">
+        <span class="text-red-600 font-black">2.</span> <span><strong>眼神不會追視</strong>移動的物體，或很少與照顧者有眼神接觸。</span>
+       </div>
+       <div class="p-3.5 rounded-xl bg-red-50/70 border border-red-200 flex items-start gap-2.5">
+        <span class="text-red-600 font-black">3.</span> <span><strong>對聲音沒有反應</strong>，也不會發出任何「啊、咕」等聲音或笑聲。</span>
+       </div>
+       <div class="p-3.5 rounded-xl bg-red-50/70 border border-red-200 flex items-start gap-2.5">
+        <span class="text-red-600 font-black">4.</span> <span><strong>雙手總是緊緊握拳</strong>（拇指內收包在拳頭裡）完全張不開，或雙腿非常僵硬難以彎曲。</span>
+       </div>
+       <div class="p-3.5 rounded-xl bg-red-50/70 border border-red-200 flex items-start gap-2.5 sm:col-span-2">
+        <span class="text-red-600 font-black">5.</span> <span><strong>左右明顯不對稱</strong>（例如只用單側手腳活動，另一側幾乎不動）。</span>
+       </div>
+      </div>
+     </div>
+    </div>
+    <!-- 區塊 B：翻身期的居家安全 3 鐵律 -->
+    <div class="bg-white sketch-card border-2 border-sage shadow-notebook-sage overflow-hidden">
+     <div class="bg-sage text-white px-5 py-3.5 flex items-center gap-2.5">
+      <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+       <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+      </svg>
+      <h3 class="font-rounded font-black text-lg sm:text-xl">翻身期的「居家安全 3 鐵律」</h3>
+     </div>
+     <div class="p-5 sm:p-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="p-4 rounded-2xl bg-sagelight/55 border border-sage/30">
+       <div class="font-rounded font-bold text-base text-navycharcoal mb-1.5">✋ 1. 一隻手永遠不離開寶寶</div>
+       <p class="text-xs sm:text-sm text-softslate leading-relaxed">很多寶寶的「人生第一次翻身」，就發生在爸媽轉身拿濕紙巾的 3 秒鐘！換尿布或在大人床上時，<strong class="text-navycharcoal">務必隨時有一隻手扶著寶寶</strong>。</p>
+      </div>
+      <div class="p-4 rounded-2xl bg-sagelight/55 border border-sage/30">
+       <div class="font-rounded font-bold text-base text-navycharcoal mb-1.5">🛌 2. 正式跟包巾說掰掰</div>
+       <p class="text-xs sm:text-sm text-softslate leading-relaxed">只要寶寶出現側翻或學翻身的跡象，睡覺時就<strong class="text-navycharcoal">不能再包緊包巾</strong>（避免翻趴後雙手被困住無法支撐呼吸），請改穿防踢背心。</p>
+      </div>
+      <div class="p-4 rounded-2xl bg-sagelight/55 border border-sage/30">
+       <div class="font-rounded font-bold text-base text-navycharcoal mb-1.5">🧻 3. 小物件遠離地板</div>
+       <p class="text-xs sm:text-sm text-softslate leading-relaxed">寶寶抓到什麼都會往嘴巴塞！凡是能塞進<strong class="text-navycharcoal">「衛生紙捲筒」</strong>的小零件、硬幣、鈕扣電池，通通不能出現在寶寶伸手可及的範圍。</p>
+      </div>
+     </div>
+    </div>
+   </section>
+   <!-- ==================== 第五區：新手爸媽常見 Q&A ==================== -->
+   <section id="sec-faq" class="scroll-mt-16">
+    <div class="bg-white sketch-card shadow-notebook p-6 sm:p-8">
+     <div class="mb-5">
+      <span class="inline-block px-3 py-1 rounded-full bg-mustardlight text-navycharcoal font-bold text-xs tracking-wider mb-2">PART 05｜門診解惑時間</span>
+      <h2 class="font-rounded font-black text-2xl sm:text-3xl text-navycharcoal">新手爸媽常見 Q&amp;A</h2>
+      <p class="text-xs sm:text-sm text-softslate mt-1">點擊問題展開黃醫師的溫暖解答</p>
+     </div>
+     <div class="space-y-3">
+      <!-- Q1 -->
+      <div class="border-2 border-navycharcoal/10 rounded-2xl overflow-hidden">
+       <button type="button" onclick="toggleFaq(1)" class="w-full px-4 py-3.5 text-left bg-warmpaper/70 hover:bg-warmpaper flex items-center justify-between gap-3 font-bold text-sm sm:text-base text-navycharcoal transition cursor-pointer"> <span>Q1：別人的寶寶 3 個月就會翻身了，我的滿 4 個月還不會，是不是發展遲緩？</span> <span id="faq-icon-1" class="text-terracotta text-xl font-black transition-transform duration-200">+</span> </button>
+       <div id="faq-ans-1" class="hidden px-4 py-3.5 bg-white text-sm text-softslate leading-relaxed border-t border-navycharcoal/10">
+        <strong class="text-navycharcoal">完全不用擔心！</strong>翻身的正常月齡範圍非常寬，從 <strong class="text-navycharcoal">4 個月到 6～7 個月</strong> 學會都算正常。穿太多厚重衣服、床墊太軟、或平常較少練習 Tummy Time，都會讓翻身晚一點點出現。只要寶寶趴著能穩穩抬頭、手腳活動有活力，多給他一點地板時間練習就好。
+       </div>
+      </div>
+      <!-- Q2 -->
+      <div class="border-2 border-navycharcoal/10 rounded-2xl overflow-hidden">
+       <button type="button" onclick="toggleFaq(2)" class="w-full px-4 py-3.5 text-left bg-warmpaper/70 hover:bg-warmpaper flex items-center justify-between gap-3 font-bold text-sm sm:text-base text-navycharcoal transition cursor-pointer"> <span>Q2：寶寶一直吃手、吃到滿臉口水，要不要戴手套或阻止他？</span> <span id="faq-icon-2" class="text-terracotta text-xl font-black transition-transform duration-200">+</span> </button>
+       <div id="faq-ans-2" class="hidden px-4 py-3.5 bg-white text-sm text-softslate leading-relaxed border-t border-navycharcoal/10">
+        <strong class="text-terracotta">千萬不要戴手套！</strong>4 個月是手眼協調與口腔探索的關鍵期，吃手代表寶寶成功控制自己的雙手找到嘴巴，是「變聰明」與自我安撫的表現。只要幫寶寶把小手洗乾淨、擦乾下巴口水並薄擦凡士林保護皮膚即可。
+       </div>
+      </div>
+      <!-- Q3 -->
+      <div class="border-2 border-navycharcoal/10 rounded-2xl overflow-hidden">
+       <button type="button" onclick="toggleFaq(3)" class="w-full px-4 py-3.5 text-left bg-warmpaper/70 hover:bg-warmpaper flex items-center justify-between gap-3 font-bold text-sm sm:text-base text-navycharcoal transition cursor-pointer"> <span>Q3：為了讓頭型變圓，可以讓寶寶趴睡嗎？</span> <span id="faq-icon-3" class="text-terracotta text-xl font-black transition-transform duration-200">+</span> </button>
+       <div id="faq-ans-3" class="hidden px-4 py-3.5 bg-white text-sm text-softslate leading-relaxed border-t border-navycharcoal/10">
+        <strong class="text-red-600">絕對不行！</strong>1 歲以下嬰兒睡眠時唯一安全的姿勢只有「仰睡」，趴睡或側睡都會大幅增加「嬰兒猝死症（SIDS）」的風險。想顧頭型，請在<strong class="text-navycharcoal">白天清醒、大人看著的時候</strong>多做 Tummy Time，或仰睡時偶爾幫寶寶輕輕把頭轉向不同側即可。
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <!-- ==================== 延伸閱讀：其他四個月健兒門診衛教 ==================== -->
+   <section id="sec-more-guides" class="canva-section scroll-mt-16 mt-8">
+    <div class="canva-card bg-white sketch-card shadow-notebook p-6 sm:p-8">
+     <div class="flex flex-col sm:flex-row sm:items-center gap-4 mb-6">
+      <div class="flex-1">
+       <span class="canva-tag inline-block px-3 py-1 rounded-full bg-sagelight text-navycharcoal font-bold text-xs tracking-wider mb-2">延伸閱讀｜4 個月健兒門診衛教</span>
+       <h2 class="canva-text font-rounded font-black text-2xl sm:text-3xl text-navycharcoal">看看其它黃醫師4個月健兒門診衛教</h2>
+      </div>
+      <div class="flex items-center gap-2 shrink-0" aria-hidden="true">
+       <img id="more-guides-baby-image" src="pic2.png" alt="趴著微笑的寶寶插畫" loading="lazy" class="canva-image w-20 h-14 object-contain rounded-xl"> <img id="more-guides-star-image" src="pic3.png" alt="寶寶看著星星吊飾的插畫" loading="lazy" class="canva-image w-20 h-14 object-contain rounded-xl">
+      </div>
+     </div>
+     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <a id="guide-complementary-food" href="../first-foods/index.html" target="_blank" rel="noopener noreferrer" class="canva-link block p-5 rounded-2xl bg-terracottalight/60 border-2 border-terracotta/20 hover:border-terracotta hover:shadow-notebook-coral transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta"> 
+       <h3 class="font-rounded font-black text-lg text-navycharcoal mb-2">寶寶的第一口幸福 ↗</h3> 
+       <p class="text-sm text-softslate leading-relaxed">該添加副食品了嗎？添加副食品有什麼要注意的？有沒有進度參考呢？</p> 
+      </a> <a id="guide-sleep-regression" href="../sleep-regression/index.html" target="_blank" rel="noopener noreferrer" class="canva-link block p-5 rounded-2xl bg-mustardlight/70 border-2 border-mustard/50 hover:border-amber-500 hover:shadow-notebook-mustard transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600"> 
+       <h3 class="font-rounded font-black text-lg text-navycharcoal mb-2">又開始半夜哭醒怎麼了？ ↗</h3> 
+       <p class="text-sm text-softslate leading-relaxed">什麼是睡眠倒退期？我可以怎麼應對呢？</p> 
+      </a> <a id="guide-drool-rash" href="../drool-rash/index.html" target="_blank" rel="noopener noreferrer" class="canva-link block p-5 rounded-2xl bg-sagelight/70 border-2 border-sage/30 hover:border-sage hover:shadow-notebook-sage transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sage"> 
+       <h3 class="font-rounded font-black text-lg text-navycharcoal mb-2">口水怪獸來襲！ ↗</h3> 
+       <p class="text-sm text-softslate leading-relaxed">口水疹要怎麼處理？什麼樣的口水疹要特別注意可能的醫療協助？</p> 
+      </a> <a id="guide-reading-with-baby" href="../reading/index.html" target="_blank" rel="noopener noreferrer" class="canva-link block p-5 rounded-2xl bg-warmpaper border-2 border-navycharcoal/10 hover:border-navycharcoal/40 hover:shadow-notebook transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navycharcoal"> 
+       <h3 class="font-rounded font-black text-lg text-navycharcoal mb-2">每長大一點都來回頭看！ ↗</h3> 
+       <p class="text-sm text-softslate leading-relaxed">親子共讀衛教，看看不同月齡的嬰兒/兒童適合的親子共讀方式和選用的書籍吧！</p> 
+      </a>
+     </div>
+    </div>
+   </section>
+  </main>
+  <!-- ==================== 頁尾 Footer ==================== -->
+  <footer class="bg-warmpaper border-t-2 border-navycharcoal/10 py-10 px-4">
+   <div class="max-w-4xl mx-auto text-center">
+    <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-terracottalight text-terracotta mb-3">
+     <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path>
+     </svg>
+    </div>
+    <h3 class="font-rounded font-black text-lg sm:text-xl text-navycharcoal mb-2">每天 15 分鐘的專心陪伴，就是給寶寶最好的成長禮物！</h3>
+    <p class="text-xs sm:text-sm text-softslate max-w-xl mx-auto leading-relaxed mb-5">親愛的爸媽，看著寶寶每天多抬高一點點頭、多露出一抹微笑，就是育兒路上最療癒的時刻。放輕鬆、享受與寶寶在地板上打滾互動的快樂吧！</p>
+    <div class="inline-block px-5 py-2.5 rounded-2xl bg-white border border-navycharcoal/15 shadow-sm mb-4">
+     <div class="font-rounded font-bold text-sm sm:text-base text-navycharcoal">輔大醫院 兒童感染科 黃崧銘 醫師 監修</div>
+    </div>
+    <p class="text-[11px] sm:text-xs text-softslate/85 max-w-lg mx-auto">※ 本衛教資訊為 4 個月健兒門診輔助衛教資料，僅供一般育兒參考。每位寶寶的出生週數（如早產兒需依矯正年齡評估）與發展狀況不同，若有疑慮請諮詢您的兒科醫師。</p>
+   </div>
+  </footer>
+  <!-- ==================== 回到頂部懸浮按鈕 ==================== -->
+  <button id="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="回到頂部" class="fixed bottom-5 right-5 z-50 w-11 h-11 rounded-full bg-terracotta text-white shadow-notebook flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 hover:bg-[#d16a4f] active:scale-90 cursor-pointer"> 
+   <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m18 15-6-6-6 6"></path>
+   </svg> 
+  </button> <!-- ==================== 互動功能 JavaScript ==================== -->
+  <script>
+    // 1. 發展里程碑互動檢核表邏輯
+    function updateMilestones() {
+      const checkboxes = document.querySelectorAll('.ms-checkbox');
+      const items = document.querySelectorAll('.ms-item');
+      let count = 0;
+
+      checkboxes.forEach((cb, idx) => {
+        if (cb.checked) {
+          count++;
+          items[idx].classList.add('border-sage', 'bg-sagelight/25');
+          items[idx].classList.remove('border-transparent');
+        } else {
+          items[idx].classList.remove('border-sage', 'bg-sagelight/25');
+          items[idx].classList.add('border-transparent');
+        }
+      });
+
+      const total = checkboxes.length;
+      const percent = Math.round((count / total) * 100);
+      document.getElementById('milestone-count').textContent = `已解鎖 ${count} / ${total} 項`;
+      document.getElementById('milestone-bar').style.width = `${percent}%`;
+
+      const fbBox = document.getElementById('milestone-feedback');
+      const fbText = document.getElementById('milestone-feedback-text');
+
+      if (count === 0) {
+        fbBox.className = 'text-xs sm:text-sm text-navycharcoal flex items-center gap-2.5 bg-white/90 p-3 rounded-xl border-l-4 border-sage';
+        fbText.innerHTML = '🌱 點選下方寶寶已經會做的動作，一起記錄他可愛的成長足跡吧！';
+      } else if (count <= 4) {
+        fbBox.className = 'text-xs sm:text-sm text-navycharcoal flex items-center gap-2.5 bg-mustardlight/70 p-3 rounded-xl border-l-4 border-amber-500';
+        fbText.innerHTML = '🌤️ <strong>寶寶正在穩穩進步中！</strong>每個寶寶都有自己的步調，每天多陪他說說話、玩玩 Tummy Time，很快就會解鎖更多技能喔！';
+      } else if (count <= 7) {
+        fbBox.className = 'text-xs sm:text-sm text-navycharcoal flex items-center gap-2.5 bg-sagelight/80 p-3 rounded-xl border-l-4 border-sage';
+        fbText.innerHTML = '👏 <strong>好棒的表現！</strong>寶寶的肌力、視覺與社交互動都在軌道上穩健成長，爸媽的陪伴功不可沒！';
+      } else {
+        fbBox.className = 'text-xs sm:text-sm text-navycharcoal flex items-center gap-2.5 bg-terracottalight/80 p-3 rounded-xl border-l-4 border-terracotta';
+        fbText.innerHTML = '🎉 <strong>太厲害了！寶寶已經準備好迎接下一階段的翻身大冒險囉！</strong>記得隨時留意居家防墜安全喔！';
+      }
+    }
+
+    function resetMilestones() {
+      document.querySelectorAll('.ms-checkbox').forEach(cb => cb.checked = false);
+      updateMilestones();
+    }
+
+    // 2. 今日 Tummy Time 累積小記錄器
+    let totalTummyMinutes = 0;
+
+    function addTummyTime(mins) {
+      totalTummyMinutes += mins;
+      updateTummyUI();
+    }
+
+    function resetTummyTime() {
+      totalTummyMinutes = 0;
+      updateTummyUI();
+    }
+
+    function updateTummyUI() {
+      document.getElementById('tt-minutes').textContent = totalTummyMinutes;
+      const barPercent = Math.min(100, Math.round((totalTummyMinutes / 30) * 100));
+      document.getElementById('tt-bar').style.width = `${barPercent}%`;
+
+      const statusEl = document.getElementById('tt-status');
+      if (totalTummyMinutes === 0) {
+        statusEl.textContent = '每次分段累積一點點，很快就達標囉！';
+        statusEl.className = 'text-xs text-softslate';
+      } else if (totalTummyMinutes < 30) {
+        statusEl.textContent = `太棒了！距離今日 30 分鐘基礎目標還差 ${30 - totalTummyMinutes} 分鐘，繼續加油！`;
+        statusEl.className = 'text-xs text-sage font-bold';
+      } else {
+        statusEl.textContent = '🎉 恭喜達成今日 Tummy Time 目標！寶寶的脖子與背部又更有力囉！';
+        statusEl.className = 'text-xs text-terracotta font-bold';
+      }
+    }
+
+    // 3. 4 個親子互動小遊戲頁籤切換
+    function switchGame(gameNum) {
+      const colors = {
+        1: { border: 'border-terracotta', bg: 'bg-terracotta', shadow: 'shadow-notebook-coral' },
+        2: { border: 'border-sage', bg: 'bg-sage', shadow: 'shadow-notebook-sage' },
+        3: { border: 'border-amber-500', bg: 'bg-amber-500', shadow: 'shadow-notebook-mustard' },
+        4: { border: 'border-navycharcoal', bg: 'bg-navycharcoal', shadow: 'shadow-notebook' }
+      };
+
+      for (let i = 1; i <= 4; i++) {
+        const panel = document.getElementById(`game-panel-${i}`);
+        const btn = document.getElementById(`game-btn-${i}`);
+        const subLabel = btn.querySelector('div:first-child');
+
+        if (i === gameNum) {
+          panel.classList.remove('hidden');
+          const c = colors[i];
+          btn.className = `game-tab p-3 rounded-2xl font-rounded font-bold text-xs sm:text-sm border-2 ${c.border} ${c.bg} text-white ${c.shadow} transition text-left cursor-pointer`;
+          subLabel.className = 'opacity-90 text-[11px]';
+        } else {
+          panel.classList.add('hidden');
+          btn.className = 'game-tab p-3 rounded-2xl font-rounded font-bold text-xs sm:text-sm border-2 border-navycharcoal/15 bg-white text-navycharcoal hover:bg-warmpaper transition text-left cursor-pointer';
+          subLabel.className = 'text-softslate text-[11px]';
+        }
+      }
+    }
+
+    // 4. FAQ 手風琴開合邏輯
+    function toggleFaq(num) {
+      const ans = document.getElementById(`faq-ans-${num}`);
+      const icon = document.getElementById(`faq-icon-${num}`);
+      const isHidden = ans.classList.contains('hidden');
+
+      if (isHidden) {
+        ans.classList.remove('hidden');
+        ans.classList.add('animate-fade-slide');
+        icon.textContent = '−';
+        icon.style.transform = 'rotate(180deg)';
+      } else {
+        ans.classList.add('hidden');
+        icon.textContent = '+';
+        icon.style.transform = 'rotate(0deg)';
+      }
+    }
+
+    // 5. 監聽頁面捲動顯示回到頂部按鈕
+    window.addEventListener('scroll', () => {
+      const btn = document.getElementById('back-to-top');
+      if (window.scrollY > 380) {
+        btn.classList.remove('opacity-0', 'pointer-events-none');
+        btn.classList.add('opacity-100');
+      } else {
+        btn.classList.add('opacity-0', 'pointer-events-none');
+        btn.classList.remove('opacity-100');
+      }
+    });
+  </script>
+ 
+<canva-replacement-content-sizer style="position: fixed; z-index: 2147483647; pointer-events: none;"></canva-replacement-content-sizer><canva-replacement-content-overlay style="position: fixed; z-index: 2147483647; pointer-events: none;"></canva-replacement-content-overlay><canva-replacement-content-sizer style="position: fixed; z-index: 2147483647; pointer-events: none;"></canva-replacement-content-sizer><canva-replacement-content-overlay style="position: fixed; z-index: 2147483647; pointer-events: none;"></canva-replacement-content-overlay><canva-replacement-content-sizer style="position: fixed; z-index: 2147483647; pointer-events: none;"></canva-replacement-content-sizer><canva-replacement-content-overlay style="position: fixed; z-index: 2147483647; pointer-events: none;"></canva-replacement-content-overlay></body></html>
